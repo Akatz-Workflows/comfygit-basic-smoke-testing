@@ -54,7 +54,7 @@ download_url = "https://cdn.comfy.org/akatz/comfygit-manager/0.0.24/node.zip"
 source = "development"
 criticality = "optional"
 branch = "dev"
-pinned_commit = "910174c99fd1baac57e2e4afb234c46eec89a9fc"
+pinned_commit = "21eccea0728ab3685b74c7c6894bd028c5718235"
 
 [tool.comfygit.nodes.comfyui-kjnodes]
 name = "ComfyUI-KJNodes"
